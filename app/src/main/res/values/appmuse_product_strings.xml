@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="appmuse_action_library_browse">Browse music</string>
+    <string name="appmuse_action_library_delete_file">Delete from phone</string>
+    <string name="appmuse_action_library_discover">Allow Music Access</string>
+    <string name="appmuse_action_library_favorite">Toggle favorite</string>
+    <string name="appmuse_action_library_hide">Hide from library</string>
+    <string name="appmuse_action_playback_appearance">Appearance</string>
+    <string name="appmuse_action_playback_control">Playback controls</string>
+    <string name="appmuse_action_playback_effects">Audio effects</string>
+    <string name="appmuse_action_playback_queue">Manage queue</string>
+    <string name="appmuse_action_playback_restore">Restore playback session</string>
+    <string name="appmuse_action_playback_settings">Settings</string>
+    <string name="appmuse_action_playlists_create_playlist">Create playlist</string>
+    <string name="appmuse_action_playlists_edit_playlist">Manage playlist</string>
+    <string name="appmuse_action_playlists_play_playlist">Play playlist</string>
+    <string name="appmuse_app_name">Asali Player</string>
+    <string name="appmuse_feature_library_nav">Library</string>
+    <string name="appmuse_feature_library_title">Music Library</string>
+    <string name="appmuse_feature_playback_nav">Now Playing</string>
+    <string name="appmuse_feature_playback_title">Now Playing</string>
+    <string name="appmuse_feature_playlists_nav">Playlists</string>
+    <string name="appmuse_feature_playlists_title">Playlists</string>
+    <string name="appmuse_requirements_library_delete">Keep Delete from phone separate from Hide from library. Explain permanent device-file deletion, require confirmation and use Android MediaStore deletion authorization where applicable. Never silently delete files.</string>
+    <string name="appmuse_requirements_library_discovery">Discover real local MP3 and M4A files through Android MediaStore, including subfolders, metadata, artwork, duration and file information. Observe changes and refresh on foreground entry without duplicate entries.</string>
+    <string name="appmuse_requirements_library_empty">Never include demo songs, fake metadata or placeholder library entries. Design helpful empty states for every library view and Playlists.</string>
+    <string name="appmuse_requirements_library_hide">Hide a track from the visible library without deleting its device file, and persist the hidden selection locally.</string>
+    <string name="appmuse_requirements_library_organization">Recently Added sorts by date added; Favorites supports persistent unique heart selections; Most Played uses persistent play counts; Tracks offers alphabetical and date-added sorting with title, artist, album, duration and artwork; Albums…</string>
+    <string name="appmuse_requirements_library_views">Provide seven individually selectable bottom buttons: Recently Added, Favorites, Most Played, Tracks, Albums, Folders and Playlists. Use horizontally scrollable navigation if needed.</string>
+    <string name="appmuse_requirements_library_welcome">First launch explains local playback, automatic discovery, no account and on-device privacy. Request version-appropriate audio permission only after Allow Music Access.</string>
+    <string name="appmuse_requirements_platform">Native Kotlin and Jetpack Compose only. MediaStore for discovery, Media3 for playback, Room for local structured data and DataStore for preferences. No login, cloud database, streaming, analytics or required network access.</string>
+    <string name="appmuse_requirements_playback_appearance">Default dark near-black, burgundy and purple surfaces with red/pink highlights, rounded cards, modern typography and subtle gradients. Offer Crimson, Electric Pink, Violet, Rose, Purple and Red accents plus a custom color picker.</string>
+    <string name="appmuse_requirements_playback_effects">Use Android native equalizer and bass boost on the actual playback audio session, expose other available supported effects, custom band adjustments, reset and Normal, Classical, Dance, Electronic, Hip-Hop, Jazz, Pop, Rock and Custom…</string>
+    <string name="appmuse_requirements_playback_engine">Use real Media3 audio playback with play, pause, previous, next, seeking, progress, shuffle and repeat off/all/one. Persist favorites and play counts locally. Support foreground background playback, notification, lock-screen controls…</string>
+    <string name="appmuse_requirements_playback_layout">Now Playing uses centered undistorted artwork or a designed fallback, title, artist, album, artwork-inspired ambient glow and smooth track transitions. Place the heart above progress and queue left of main controls.</string>
+    <string name="appmuse_requirements_playback_queue">Add tracks to queue, reorder them, remove individual entries and clear the queue.</string>
+    <string name="appmuse_requirements_playback_restore">Persist last track, playback position, queue and order, shuffle, repeat and playing/paused intent. Restore the saved intent when reopened, including requesting resumed playback if previously playing, subject to Android foreground-service…</string>
+    <string name="appmuse_requirements_playback_settings">Use a top-right gear to open Appearance, Audio, Library, Playback, Storage and About sections. Show permission and library refresh information, actual storage information, playback restoration and shuffle/repeat preferences, queue…</string>
+    <string name="appmuse_requirements_playlists_management">Persist playlists locally. Create, rename and delete playlists; add and remove songs; play entire playlists through the shared playback engine. Playlist deletion does not delete device music files.</string>
+</resources>
